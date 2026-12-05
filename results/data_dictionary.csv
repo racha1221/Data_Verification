@@ -1,0 +1,27 @@
+Variable,Description,Variable Type,Pandas Type,Missing Count,Missing (%),Notes
+id,Patient identifier,Identifier,int64,0,0.0,
+age,Age,Numeric,float64,5,1.79,
+bp,Blood pressure,Numeric,float64,9,3.21,
+sg,Specific gravity,Ordinal,float64,36,12.86,Five ordered levels; encoding to be reviewed
+al,Albumin level,Ordinal,float64,35,12.5,
+su,Sugar level,Ordinal,float64,38,13.57,
+rbc,Red blood cells,Categorical,object,107,38.21,
+pc,Pus cell,Categorical,object,50,17.86,
+pcc,Pus cell clumps,Categorical,object,4,1.43,
+ba,Bacteria,Categorical,object,4,1.43,
+bgr,Random blood glucose,Numeric,float64,33,11.79,
+bu,Blood urea,Numeric,float64,14,5.0,
+sc,Serum creatinine,Numeric,float64,12,4.29,Extreme value to investigate: 76
+sod,Sodium,Numeric,float64,67,23.93,Suspicious extreme value: 4.5
+pot,Potassium,Numeric,float64,68,24.29,Suspicious extreme value: 47
+hemo,Hemoglobin,Numeric,float64,39,13.93,
+pcv,Packed cell volume,Numeric,float64,51,18.21,
+wc,White blood cell count,Numeric,object,78,27.86,Special missing marker; numeric conversion needed
+rc,Red blood cell count,Numeric,object,94,33.57,Special missing marker; numeric conversion needed
+htn,Hypertension,Categorical,object,1,0.36,
+dm,Diabetes mellitus,Categorical,object,1,0.36,Extra tab characters in category labels
+cad,Coronary artery disease,Categorical,object,1,0.36,Extra tab characters in category labels
+appet,Appetite,Categorical,object,0,0.0,
+pe,Pedal edema,Categorical,object,0,0.0,
+ane,Anemia,Categorical,object,0,0.0,
+classification,CKD diagnosis,Target,object,0,0.0,
