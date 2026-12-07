@@ -56,3 +56,17 @@ Les contributions seront ajoutées dans ce document à la fin de chaque étape, 
 - Les fichiers ou résultats produits.
 - Les éventuelles difficultés rencontrées.
 - Les modifications importantes apportées au projet.
+
+### Étape 2 – Nettoyage et prétraitement des données
+
+**Responsable : ZHAO Yajie — Terminée**
+
+- Vérification de la plausibilité médicale des valeurs numériques.
+- Détection et analyse des valeurs aberrantes par la méthode IQR.
+- Identification et remplacement de trois mesures médicalement non plausibles par des valeurs manquantes.
+- Uniformisation des formats, des types de données et des catégories.
+- Définition de la stratégie d'encodage et de standardisation, en tenant compte des risques de fuite de données.
+- Création du jeu de données nettoyé et du journal de nettoyage.
+- Mise à jour des statistiques de valeurs manquantes et validation finale.
+
+**Livrable principal :** `notebooks/02_data_cleaning.ipynb`.
