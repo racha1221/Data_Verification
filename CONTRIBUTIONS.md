@@ -13,18 +13,22 @@ Il sera mis à jour régulièrement au fur et à mesure de l'avancement du proje
 | 1 | Exploration des données CKD (EDA), identification des variables, analyse des distributions et cartographie des valeurs manquantes. | ZHAO Yajie |
 | 2 | Nettoyage des données, vérification de la plausibilité médicale, détection des valeurs aberrantes, harmonisation des formats et définition de la stratégie de prétraitement. | ZHAO Yajie |
 | 3 | Analyse des mécanismes de données manquantes (MCAR, MAR, MNAR), extraction des observations complètes et construction d'un modèle de référence par imputation et régression logistique. | ZHAO Yajie |
-| 4 | Simulation contrôlée des valeurs manquantes selon les mécanismes MCAR, MAR et MNAR, avec des taux de 10 %, 30 % et 50 %. | ZHAO Yajie : MCAR ; MAR et MNAR à répartir |
-| 5 | Comparaison des méthodes de traitement des valeurs manquantes : suppression des observations, méthodes d'imputation et modèle prenant en charge nativement les valeurs manquantes. Évaluation de la qualité des imputations. | Racha : MCAR ; autres scénarios à répartir |
-| 6 | Comparaison des modèles de diagnostic CKD, validation croisée stratifiée, évaluation des performances (AUC, sensibilité, spécificité, F1-score) et analyse de leur stabilité. | Racha : MCAR ; autres scénarios à répartir |
-| 7 | Évaluation et calibration des probabilités de diagnostic, analyse des courbes de calibration et du score de Brier, interprétation des modèles avec SHAP. | À répartir ensemble |
-| 8 | Étude de la robustesse des modèles : évaluation sur d'autres données, généralisation et simulation de nouveaux patients présentant des valeurs manquantes. | À répartir ensemble |
-| 9 | Développement du tableau de bord, rédaction du rapport technique, préparation de la présentation, vérification du code et finalisation des livrables. | Travail en commun |
+| 4 | Simulation contrôlée des valeurs manquantes selon les mécanismes MCAR, MAR et MNAR, avec des taux de 10 %, 30 % et 50 %. | ZHAO Yajie |
+| 5 | Comparaison des méthodes de traitement des valeurs manquantes : suppression des observations, méthodes d'imputation et modèle prenant en charge nativement les valeurs manquantes. Évaluation de la qualité des imputations. | Racha |
+| 6 | Comparaison des modèles de diagnostic CKD, validation croisée stratifiée, évaluation des performances (AUC, sensibilité, spécificité, F1-score) et analyse de leur stabilité. | Racha |
+| 7 | Évaluation et calibration des probabilités de diagnostic, analyse des courbes de calibration et du score de Brier, interprétation des modèles avec SHAP. | Racha |
+| 8 | Étude de la robustesse des modèles : évaluation sur d'autres données, généralisation et simulation de nouveaux patients présentant des valeurs manquantes. | Racha |
+| 9 | Développement du tableau de bord, rédaction du rapport technique, préparation de la présentation PowerPoint, organisation du dépôt GitHub et finalisation des livrables. | ZHAO Yajie et Racha |
 
-Cette répartition correspond à l'organisation initiale du projet. Elle pourra être adaptée en fonction de l'avancement des expériences et des décisions prises par les deux membres du groupe.
+Cette répartition correspond à l'organisation convenue entre les deux membres du groupe. Elle permet à chaque membre de prendre en charge des étapes complètes du projet, tout en maintenant une collaboration sur les résultats et les livrables.
 
-Chaque membre est responsable de ses tâches principales, mais les méthodes, les résultats et les conclusions seront discutés et vérifiés conjointement.
+ZHAO Yajie est responsable des étapes 1 à 4, consacrées à l'exploration, au nettoyage, à l'analyse des mécanismes de données manquantes et à leur simulation.
 
-Les contributions réellement effectuées seront documentées dans les sections suivantes afin d'assurer la traçabilité du travail de chacun.
+Racha est responsable des étapes 5 à 8, consacrées au traitement des valeurs manquantes, aux expériences de diagnostic, à la calibration et aux tests de robustesse.
+
+L'étape 9 sera réalisée conjointement. Elle comprend notamment le développement du tableau de bord, la finalisation du rapport technique, la préparation de la soutenance et l'organisation des fichiers sur GitHub.
+
+Chaque membre pourra vérifier les résultats de l'autre afin d'assurer la cohérence et la qualité du travail final. Les contributions effectivement réalisées seront documentées dans les sections suivantes.
 ## 2. Contributions réalisées
 
 ### Étape 1 – Exploration des données CKD
