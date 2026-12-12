@@ -1,0 +1,7 @@
+﻿Variables,Statistical Evidence,Preliminary Interpretation
+11 numerical features,Little's MCAR test: p ≈ 0.000001,MCAR rejected for this subset
+"rbc, rc, wc, pot, sod, pcv, pc, hemo, bgr",Significant association with CKD diagnosis,MAR plausible; MNAR not excluded
+"al, sg, su",Associated with CKD diagnosis and observed anemia status,MAR plausible; additional observed evidence
+"pcc, ba",Associated with diagnosis; few missing observations,Mechanism uncertain
+"age, bp, bu, sc, htn, dm, cad",No significant association with diagnosis detected,Mechanism undetermined
+"appet, pe, ane",No missing values,Not applicable
