@@ -70,3 +70,24 @@ Les contributions seront ajoutées dans ce document à la fin de chaque étape, 
 - Mise à jour des statistiques de valeurs manquantes et validation finale.
 
 **Livrable principal :** `notebooks/02_data_cleaning.ipynb`.
+
+### Étape 3 – Analyse des mécanismes de données manquantes et modèle de référence
+
+**Responsable : ZHAO Yajie — Terminée**
+
+- Analyse des mécanismes de données manquantes MCAR, MAR et MNAR.
+- Réalisation du test de Little sur 11 variables numériques.
+- Analyse des associations entre les valeurs manquantes et le diagnostic CKD à l'aide des tests du Chi-deux et de Fisher.
+- Application de la correction Benjamini–Hochberg (FDR) pour les comparaisons multiples.
+- Étude des associations entre les valeurs manquantes et les variables cliniques observées, notamment l'anémie.
+- Élaboration d'un tableau de synthèse des mécanismes de données manquantes et discussion de leurs causes possibles.
+- Extraction d'un sous-ensemble de 106 patients sans valeurs manquantes pour les simulations futures.
+- Construction d'un modèle de référence avec imputation, encodage, standardisation et régression logistique.
+- Évaluation du modèle par validation croisée stratifiée à 5 plis, répétée 10 fois.
+
+**Livrables :**
+- `notebooks/03_missing_mechanisms.ipynb`
+- `results/missing_mechanism_summary.csv`
+- `results/baseline_logistic_regression.csv`
+
+Les données individuelles des patients sont conservées localement et ne sont pas publiées dans le dépôt GitHub.
