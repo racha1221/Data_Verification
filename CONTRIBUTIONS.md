@@ -1,25 +1,30 @@
 # Contributions des membres du groupe
 
-## 1. Organisation du travail
+# 1. Organisation du travail
 
-Ce document présente la répartition des tâches et les contributions réalisées par chaque membre du groupe dans le cadre du projet sur les données médicales manquantes et le diagnostic de la maladie rénale chronique (CKD).
+Ce document présente la répartition des tâches et les contributions réalisées par chaque membre du binôme dans le cadre du projet sur les données médicales manquantes et le diagnostic de la maladie rénale chronique (CKD).
 
 Il sera mis à jour régulièrement au fur et à mesure de l'avancement du projet.
 
-### Répartition prévisionnelle des tâches
+## Répartition prévisionnelle des tâches
 
 | Étape | Description | Responsable |
 |---|---|---|
-| 1 | Exploration des données CKD (EDA) | ZHAO Yajie |
-| 2 | Nettoyage et préparation des données | ZHAO Yajie |
-| 3 et 3.5 | Analyse des mécanismes de valeurs manquantes et modèle de référence (baseline) | ZHAO Yajie |
-| 4.1 | Simulation des valeurs manquantes MCAR (10 %, 30 %, 50 %) | ZHAO Yajie |
-| 5.1 | Traitement des valeurs manquantes MCAR | Racha |
-| 6.1 | Expériences de diagnostic CKD sur les données MCAR | Racha |
-| Étapes suivantes | Expériences complémentaires et préparation des livrables | À préciser ensemble |
+| 1 | Exploration des données CKD (EDA), identification des variables, analyse des distributions et cartographie des valeurs manquantes. | ZHAO Yajie |
+| 2 | Nettoyage des données, vérification de la plausibilité médicale, détection des valeurs aberrantes, harmonisation des formats et définition de la stratégie de prétraitement. | ZHAO Yajie |
+| 3 | Analyse des mécanismes de données manquantes (MCAR, MAR, MNAR), extraction des observations complètes et construction d'un modèle de référence par imputation et régression logistique. | ZHAO Yajie |
+| 4 | Simulation contrôlée des valeurs manquantes selon les mécanismes MCAR, MAR et MNAR, avec des taux de 10 %, 30 % et 50 %. | ZHAO Yajie : MCAR ; MAR et MNAR à répartir |
+| 5 | Comparaison des méthodes de traitement des valeurs manquantes : suppression des observations, méthodes d'imputation et modèle prenant en charge nativement les valeurs manquantes. Évaluation de la qualité des imputations. | Racha : MCAR ; autres scénarios à répartir |
+| 6 | Comparaison des modèles de diagnostic CKD, validation croisée stratifiée, évaluation des performances (AUC, sensibilité, spécificité, F1-score) et analyse de leur stabilité. | Racha : MCAR ; autres scénarios à répartir |
+| 7 | Évaluation et calibration des probabilités de diagnostic, analyse des courbes de calibration et du score de Brier, interprétation des modèles avec SHAP. | À répartir ensemble |
+| 8 | Étude de la robustesse des modèles : évaluation sur d'autres données, généralisation et simulation de nouveaux patients présentant des valeurs manquantes. | À répartir ensemble |
+| 9 | Développement du tableau de bord, rédaction du rapport technique, préparation de la présentation, vérification du code et finalisation des livrables. | Travail en commun |
 
-Cette répartition correspond à l'organisation initiale et pourra être adaptée selon l'avancement du projet.
+Cette répartition correspond à l'organisation initiale du projet. Elle pourra être adaptée en fonction de l'avancement des expériences et des décisions prises par les deux membres du groupe.
 
+Chaque membre est responsable de ses tâches principales, mais les méthodes, les résultats et les conclusions seront discutés et vérifiés conjointement.
+
+Les contributions réellement effectuées seront documentées dans les sections suivantes afin d'assurer la traçabilité du travail de chacun.
 ## 2. Contributions réalisées
 
 ### Étape 1 – Exploration des données CKD
