@@ -90,6 +90,8 @@ Les contributions seront ajoutées dans ce document à la fin de chaque étape, 
 - Application de la correction Benjamini–Hochberg (FDR) pour les comparaisons multiples.
 - Étude des associations entre les valeurs manquantes et les variables cliniques observées, notamment l'anémie.
 - Élaboration d'un tableau de synthèse des mécanismes de données manquantes et discussion de leurs causes possibles.
+- Analyse des co-occurrences de valeurs manquantes et identification des principaux groupes de variables médicales manquantes simultanément.
+- Étude des associations entre les absences simultanées et les variables cliniques observées, notamment entre les examens urinaires (sg, al, su) et l'anémie.
 - Extraction d'un sous-ensemble de 106 patients sans valeurs manquantes pour les simulations futures.
 - Construction d'un modèle de référence avec imputation, encodage, standardisation et régression logistique.
 - Évaluation du modèle par validation croisée stratifiée à 5 plis, répétée 10 fois.
