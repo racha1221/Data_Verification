@@ -23,3 +23,6 @@ kidney_disease_test.csv
 *.tmp
 Thumbs.db
 .DS_Store
+
+# Simulated patient-level datasets and missingness masks
+simulated_data/
