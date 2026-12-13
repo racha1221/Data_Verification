@@ -102,3 +102,14 @@ Les contributions seront ajoutées dans ce document à la fin de chaque étape, 
 - `results/baseline_logistic_regression.csv`
 
 Les données individuelles des patients sont conservées localement et ne sont pas publiées dans le dépôt GitHub.
+
+**Étape 4 – Simulation contrôlée des données manquantes (ZHAO Yajie)**
+
+- Extraction et validation d'un sous-ensemble de 106 patients sans valeurs manquantes.
+- Simulation de neuf scénarios combinant trois mécanismes (MCAR, MAR et MNAR) et trois taux de valeurs manquantes (10 %, 30 % et 50 %).
+- Conception du mécanisme MAR à partir des variables cliniques observées et des groupes de variables médicales présentant des absences simultanées.
+- Conception du mécanisme MNAR à partir d'hypothèses de dépendance aux valeurs réelles, en s'appuyant sur des principes issus de la littérature médicale.
+- Vérification des taux de valeurs manquantes, de la reproductibilité et des principales dépendances simulées.
+- Création des fichiers de données simulées et des masques correspondants pour les expériences suivantes.
+- Production des tableaux récapitulatifs `simulation_summary.csv` et `feature_missingness_summary.csv`.
+- Développement du notebook `04_missing_simulation.ipynb` et rédaction de la partie correspondante du rapport.
